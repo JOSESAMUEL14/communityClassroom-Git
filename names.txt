@@ -1,0 +1,1 @@
+hello this message is for that the text's are from the names.txt file!
